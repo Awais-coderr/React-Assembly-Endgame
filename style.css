@@ -1,0 +1,221 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #262626;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.js-container{
+ margin-left: auto;
+ margin-right: auto;
+ max-width: 450px;
+}
+
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+header{
+  color: white;
+}
+
+header > h1{
+  font-size: 1.4rem;
+  color: #F9F4DA;
+}
+
+header > p{
+  font-size: 0.875rem;
+    max-width: 350px;
+    color: #8E8E8E;
+}
+
+section.result{
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  color: white;
+  margin-top: 10px;
+  min-height: 60px;
+}
+
+section.result > h2{
+ margin: 0px;
+ font-size: 1.2rem;
+ padding:10px;
+}
+
+section.result > p{
+ margin: 0px;
+ padding-bottom: 10px;
+}
+
+section.result.won{
+  background-color: rgb(40, 181, 18);
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  color: white;
+  margin-top: 10px;
+}
+
+section.result.lost{
+  background-color: rgb(215, 70, 8);
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  color: white;
+  margin-top: 10px;
+}
+
+section.result.continue{
+  background-color: rgb(148, 18, 181);
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  color: white;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+section.result.right{
+  background-color: #262626;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  color: white;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+
+section.languages{
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 350px;
+  gap: 5px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+section.languages >span.chip{
+  padding: 5px;
+  border-radius: 2px;
+  position: relative;
+}
+
+section.languages >span.chip.lost::before{
+    content: "💀";
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    font-size: 0.85rem;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+section.guess{
+  display: flex;
+   margin-top: 30px;
+}
+
+section.guess > span{
+   height: 40px;
+    width: 40px;
+    margin: 1px;
+    background-color: #323232;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.125rem;
+    border-bottom: 1px solid #F9F4DA;
+}
+
+section.guess > span.missed{
+   height: 40px;
+    width: 40px;
+    margin: 1px;
+    background-color: #323232;
+    color: rgb(185, 12, 12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.125rem;
+    border-bottom: 1px solid #F9F4DA;
+}
+
+
+
+section.keyboard{
+   display: flex;
+   margin-top: 30px;
+   flex-wrap: wrap;
+   justify-content: center;
+   max-width: 450px;
+}
+
+section.keyboard > button{
+   height: 35px;
+    width: 35px;
+    margin: 4px;
+    background-color: #FCBA29;
+    border: 1px solid #D7D7D7;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+section.keyboard > button.right{
+ background-color:#10A95B;
+}
+
+section.keyboard > button.wrong{
+ background-color: #EC5D49;
+}
+
+section.keyboard > button:disabled{
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+
+.new-game-btn{
+padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 3px;
+  border: none;
+  font-size: 18px;
+  background-color: rgb(32, 92, 92);
+  color: aliceblue;
+}
+
+
+.new-game-btn:hover{
+   background-color: rgb(27, 73, 73);
+  color: rgb(183, 209, 232);
+}
+
+.new-game-btn:active{
+   background-color: rgb(2, 30, 30);
+  color: rgb(73, 145, 207);
+}
+
+
+
